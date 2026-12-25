@@ -1,0 +1,15 @@
+# virtual environment (each member makes their own)
+venv/
+
+# the full Kaggle file is 456 MB - too big for GitHub (100 MB limit)
+data/raw/
+
+# generated files
+logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# notes for the next Claude chat - not part of the submission
+README_FOR_NEXT_CHAT.md

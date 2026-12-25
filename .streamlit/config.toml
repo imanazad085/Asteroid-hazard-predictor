@@ -1,0 +1,28 @@
+# Website theme: dark "space" colours (the charts in core/plots.py use the same colours)
+[theme]
+base = "dark"
+primaryColor = "#338ced"              # buttons, sliders, the selected page in the menu
+backgroundColor = "#0b1020"           # page background
+secondaryBackgroundColor = "#131a2a"  # boxes and input fields
+textColor = "#e8ecf4"
+borderColor = "#263048"               # borders of the cards
+linkColor = "#7db8f5"
+blueColor = "#338ced"                 # same blue as "not hazardous" in the charts
+orangeColor = "#f18a59"               # same family as "hazardous" in the charts
+greenColor = "#53c556"
+dataframeHeaderBackgroundColor = "#18233f"
+
+# Fonts come from Google Fonts. Without internet the browser uses its normal font instead.
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap"
+metricValueFontWeight = 700
+
+# Rounded corners for cards, and pill-shaped buttons
+baseRadius = "0.75rem"
+buttonRadius = "full"
+
+[server]
+showEmailPrompt = false   # do not stop and ask for an email on the first run
+
+[browser]
+gatherUsageStats = false
